@@ -4,3 +4,5 @@
 
 - Sinh viên: Phạm Đức Anh – MSSV 202416117
 - Chạy chương trình: `python main.py`
+
+Requirement: Python >= 3.10
