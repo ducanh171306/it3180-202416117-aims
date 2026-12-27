@@ -33,3 +33,6 @@ class Cart:
         print("Ordered Items:")
         for i, item in enumerate(self.items, start=1):
             print(f"{i}. DVD - {item.title} - {item.cost:.2f} $")
+            
+    def discounted_total(self, percent):
+        return self.total_cost() * percent / 100
