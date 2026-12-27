@@ -19,6 +19,9 @@ class TestSearch(unittest.TestCase):
         result = search_by_category(self.items, "horror")
         self.assertEqual(result, [])
 
+    def test_search_by_title_multiple_spaces(self):
+        result = search_by_title(self.items, "the  lion")
+        self.assertEqual([d.title for d in result], ["The Lion King"])
 
 if __name__ == "__main__":
     unittest.main()
