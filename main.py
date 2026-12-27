@@ -1,5 +1,6 @@
 from aims.dvd import DigitalVideoDisc
 from aims.cart import Cart
+from aims import __version__
 
 
 def main():
@@ -11,4 +12,5 @@ def main():
 
 
 if __name__ == "__main__":
+    print(f"AIMS-mini v{__version__}")
     main()
