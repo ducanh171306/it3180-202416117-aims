@@ -1,3 +1,6 @@
+def search_by_category(items, category):
+    return [dvd for dvd in items if category.lower() in dvd.category.lower()]
+
 def search_by_title(items, keyword):
     """Tìm các mục (DVD) có tiêu đề chứa từ khóa (không phân biệt hoa/thường).
 
