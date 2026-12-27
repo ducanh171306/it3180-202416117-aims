@@ -11,6 +11,12 @@ class TestCart(unittest.TestCase):
         # Đĩa thứ 21 phải bị từ chối
         self.assertFalse(cart.add_dvd(DVD("DVD 21", 10.0)))
 
+    def test_discounted_total(self):
+        cart = Cart()
+        cart.add_dvd(DVD("Test DVD", cost=100.0))
+        self.assertAlmostEqual(cart.discounted_total(20), 80.0)
+        with self.assertRaises(ValueError):
+            cart.discounted_total(150)
 
 if __name__ == "__main__":
     unittest.main()
