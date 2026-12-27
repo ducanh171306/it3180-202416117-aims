@@ -10,5 +10,5 @@ def search_by_title(items, keyword):
     """
     if not keyword or not keyword.strip():
         return []
-    key = keyword.strip().lower()
-    return [item for item in items if key in item.title.lower()]
+    key = " ".join(keyword.lower().split())
+    return [item for item in items if key in " ".join(item.title.lower().split())]
